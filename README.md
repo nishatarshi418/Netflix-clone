@@ -1,0 +1,1 @@
+echo "# Netflix-clone" >> README.md
